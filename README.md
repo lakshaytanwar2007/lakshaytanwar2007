@@ -1,6 +1,6 @@
 # Hi there, I'm Lakshay 👋
 
-### 🚀 First-Year Software Engineering & Data Science Student
+### 🚀 First-Year  Data Science Student
 
 I'm a passionate student diving headfirst into the world of Data Science and Software Development. I love turning raw data into actionable insights and building solutions that solve real-world problems. Currently, I'm focusing on strengthening my analytical skills and expanding my programming toolkit.
 
