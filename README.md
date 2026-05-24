@@ -7,7 +7,7 @@ I'm a passionate student diving headfirst into the world of Data Science and Sof
 ---
 
 ### 🔭 What I'm Working On
-* **Data Science Projects:** Currently developing a market intelligence project focused on iPhone resale value and e-commerce trends using real-world datasets.
+* **Data Science Projects:** Currently developing a market intelligence project using real-world datasets.
 * **Continuous Learning:** Deepening my knowledge of Python for data analysis, exploring data structures in C/C++, and building a solid foundation in software engineering principles.
 * **Career Goals:** Working towards high-impact roles in Data Science and Product Management spaces.
 
